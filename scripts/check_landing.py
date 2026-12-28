@@ -1,14 +1,18 @@
-"""Validate the standalone landing page and stage only its approved HTML."""
+"""Validate the standalone landing page and stage only approved public files."""
 from html.parser import HTMLParser
 from pathlib import Path
 import re
 import os
 
 
+ICONS = {"icon": "favicon.ico", "apple-touch-icon": "apple-touch-icon.png"}
+
+
 class Landing(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = set()
+        self.icons = {}
         self.ids = set()
         self.lang = None
 
@@ -24,6 +28,10 @@ class Landing(HTMLParser):
             if attr in {"href", "xlink:href"}:
                 if tag == "a":
                     self.links.add(value)
+                elif tag == "link" and attr == "href" and fields.get("rel") in ICONS:
+                    if value != ICONS[fields["rel"]]:
+                        raise ValueError("Unexpected icon path")
+                    self.icons[fields["rel"]] = value
                 elif not value.startswith("#"):
                     raise ValueError("External reference")
 
@@ -32,6 +40,7 @@ def check(page):
     parser = Landing()
     parser.feed(page)
     parser.close()
+    assert parser.icons == ICONS
     assert parser.lang == "en"
     anchors = {"home", "progress", "research", "about", "publications", "collaboration"}
     assert anchors <= parser.ids
@@ -61,8 +70,16 @@ if __name__ == "__main__":
     check(html)
     output = Path("public-landing")
     output.mkdir(exist_ok=True)
-    target = output / "index.html"
-    if output.is_symlink() or target.is_symlink() or set(output.iterdir()) - {target}:
+    files = {"index.html": html.encode("utf-8")}
+    for name in ICONS.values():
+        source = Path("landing") / name
+        if source.is_symlink():
+            raise ValueError("Icon must be a regular file")
+        files[name] = source.read_bytes()
+    if output.is_symlink() or any(
+        item.is_symlink() or item.name not in files for item in output.iterdir()
+    ):
         raise ValueError("Use an empty staging directory")
-    target.write_text(html, encoding="utf-8")
+    for name, data in files.items():
+        (output / name).write_bytes(data)
     print("Landing page validated")
