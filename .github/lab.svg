@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 198" role="img" aria-labelledby="title">
+<title id="title">NLP Toba Research Lab</title>
+<rect width="720" height="198" rx="18" fill="#faf5e9"/>
+<g transform="translate(26 11) scale(.29)">
+<defs>
+<clipPath id="lake"><circle cx="300" cy="300" r="264"/></clipPath>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#f6dfb7" opacity=".42"/></pattern>
+<pattern id="roof" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)"><rect width="10" height="10" fill="#272020"/><path d="M2 0V10M5 0V10" stroke="#74554a"/></pattern>
+<pattern id="wood" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#a62c20"/><path d="M0 0V12M3 2V10" stroke="#4a2019" stroke-width="2"/></pattern>
+<pattern id="carve" width="36" height="16" patternUnits="userSpaceOnUse"><rect width="36" height="16" fill="#211b1b"/><path d="M0 8Q9 -6 18 8T36 8M0 8Q9 22 18 8T36 8" stroke="#f9e5c5" stroke-width="1.5" fill="none"/><circle cx="9" cy="8" r="4" fill="#be3524"/><circle cx="27" cy="8" r="4" fill="#be3524"/></pattern>
+<g id="curl" fill="#a12921" stroke="#281d1c" stroke-width="3" stroke-linejoin="round">
+<path d="M0 0C-12 -33 -4 -71 36 -86C14 -69 13 -57 16 -46C47 -97 111 -78 106 -33C103 4 52 11 45 -19C40 -42 70 -53 79 -33C68 -41 56 -28 68 -21C84 -12 99 -43 76 -54C49 -69 22 -37 25 -9L38 -33Q40 -10 21 13Z"/>
+<path d="M8 4C4 -25 22 -62 55 -67S107 -47 96 -24Q88 -6 68 -10" fill="none" stroke="#f8eacf" stroke-width="4"/>
+<path d="M21 -64Q36 -109 96 -95Q65 -92 55 -80Z"/>
+</g>
+<g id="pine" fill="#22201e"><path d="M0 0L-4 -34L-26 -27L-12 -47L-24 -44L-10 -63L-18 -59L-6 -85L-11 -82L0 -118L12 -77L6 -84L18 -53L10 -59L23 -39L11 -45L28 -25L4 -33L3 0Z"/></g>
+</defs>
+<circle cx="300" cy="300" r="282" fill="none" stroke="#a12921" stroke-width="2"/>
+<circle cx="300" cy="300" r="274" fill="none" stroke="#a12921" stroke-dasharray="1.8 5.4" stroke-width="7"/>
+<g clip-path="url(#lake)">
+<rect width="600" height="600" fill="#f3dfbd"/>
+<circle cx="360" cy="208" r="121" fill="#ba3926"/>
+<g fill="none" stroke="#fff3d9" stroke-width="3">
+<path d="M60 156H260M220 162H295M152 149H238M416 202H534M450 209H580M386 217H482M153 114H207"/>
+</g>
+<path d="M0 287L104 202L143 230L175 215L262 282L343 240L364 249L465 188L484 201L522 171L600 214V390H0Z" fill="#ca8057"/>
+<path d="M0 287L104 202L143 230L175 215L262 282L343 240L364 249L465 188L484 201L522 171L600 214V390H0Z" fill="url(#hatch)"/>
+<path d="M20 260Q135 310 170 278T315 303Q404 266 478 253L605 192V380H0Z" fill="#874536"/>
+<path d="M0 350Q180 286 348 333Q463 326 600 250V420H0Z" fill="#45302a"/>
+<path d="M0 352H600V600H0Z" fill="#d49868"/>
+<path d="M0 359H600M90 364H495M340 371H570M422 381H502M460 387H562M338 403H486M425 414H524M390 421H480M446 430H520M92 380H233M33 400H180M382 450H480M401 463H530" stroke="#fcebc9" stroke-width="4"/>
+<path d="M23 398Q102 394 141 416Q340 416 605 506V600H0Z" fill="#352421"/>
+<path d="M0 422Q163 392 600 526V600H0Z" fill="url(#hatch)"/>
+<use xlink:href="#pine" transform="translate(96 433) scale(1.25)"/><use xlink:href="#pine" transform="translate(61 420) scale(1.65)"/>
+<use xlink:href="#pine" transform="translate(455 487) scale(.76)"/><use xlink:href="#pine" transform="translate(498 480) scale(1.12)"/><use xlink:href="#pine" transform="translate(540 466) scale(1.6)"/>
+<g stroke="#231b19" stroke-width="4" stroke-linejoin="round">
+<!-- Rumah adat Batak Toba -->
+<path d="M140 379L275 361L403 396V455L275 437L140 421Z" fill="#281e1c"/>
+<path d="M149 373V442M192 373V447M245 374V454M285 378V459M333 380V467M393 389V475" stroke-width="14"/>
+<path d="M126 328L287 324L416 347L399 426L275 406L143 394Z" fill="url(#wood)"/>
+<path d="M137 366L282 374L407 391V407L280 391L137 382Z" fill="url(#carve)"/>
+<path d="M142 388L275 400L402 421V430L276 410L142 396Z" fill="#e4ab69"/>
+<path d="M120 332L211 160L301 346Z" fill="#9e2a1c"/>
+<path d="M149 309L211 194L273 320Z" fill="url(#carve)"/>
+<path d="M206 158Q345 287 456 137Q407 274 438 354L295 349Z" fill="url(#roof)"/>
+<path d="M204 149Q345 281 459 127Q449 177 410 201Q309 264 207 169Z" fill="#201918"/>
+<path d="M209 162Q340 285 451 149" fill="none" stroke="#bc4426"/>
+<path d="M202 164L218 164L222 135L211 144L199 124Z" fill="#281d1a"/>
+<path d="M103 306Q158 272 210 146Q255 277 320 320L299 351Q233 263 210 195Q173 278 121 339Z" fill="#ae2c1d"/>
+<path d="M112 314Q166 265 210 171Q256 275 309 329" fill="none" stroke="#ffe3b6" stroke-width="5"/>
+<path d="M109 316Q201 340 314 330L438 345L448 362L313 349Q190 357 114 334Z" fill="url(#carve)"/>
+<path d="M167 350H192V370H167ZM228 352H253V373H228ZM308 358L337 361V383L308 380ZM364 365L389 368V389L364 386Z" fill="#271b18"/>
+<path d="M202 356H220V398H202Z" fill="#251a17"/>
+<path d="M202 398L175 451M222 399L196 453M194 412L216 414M188 425L210 427M181 438L203 440" stroke="#e8b178" stroke-width="5"/>
+</g>
+<path d="M85 440Q205 422 319 477T550 468V590H70Z" fill="#231c1b"/>
+<g stroke="#211918" fill="none" stroke-width="3"><path d="M113 187Q127 180 138 192Q137 181 156 175M170 137Q184 133 192 144Q195 133 207 134M388 251Q403 245 412 255Q416 244 431 244"/></g>
+</g>
+<g>
+<use xlink:href="#curl" transform="translate(296 563) rotate(-17) scale(1.14)"/>
+<use xlink:href="#curl" transform="translate(304 563) scale(-1 1) rotate(-17) scale(1.14)"/>
+<use xlink:href="#curl" transform="translate(390 532) rotate(-24) scale(1.12)"/>
+<use xlink:href="#curl" transform="translate(210 532) scale(-1 1) rotate(-24) scale(1.12)"/>
+<use xlink:href="#curl" transform="translate(471 480) rotate(-41) scale(.94)"/>
+<use xlink:href="#curl" transform="translate(129 480) scale(-1 1) rotate(-41) scale(.94)"/>
+<path fill="#a12921" stroke="#271c1a" stroke-width="4" d="M300 491L326 552L300 588L274 552Z"/>
+<path fill="#fff0ce" d="M300 515L313 551L300 570L287 551Z"/>
+<path fill="#271c1a" d="M300 531L307 550L300 561L293 550Z"/>
+</g>
+</g>
+<text x="446" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold" fill="#241c19">NLP Toba Research Lab</text>
+<path d="M363 132H433M459 132H529" stroke="#a12921" stroke-width="1.5"/>
+<path d="M446 126l6 6-6 6-6-6Z" fill="#a12921"/>
+</svg>
